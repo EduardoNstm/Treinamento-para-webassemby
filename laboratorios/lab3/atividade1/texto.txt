@@ -1,0 +1,3 @@
+Automatizar tarefas simples ajuda a economizar tempo no dia a dia.
+Um script lê arquivos, organiza palavras e mostra resultados com rapidez.
+Com pequenos programas, automatizar tarefas fica mais simples e repetível.

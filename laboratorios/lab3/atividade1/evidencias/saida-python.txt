@@ -1,0 +1,7 @@
+Arquivo analisado: texto.txt
+Cinco palavras mais frequentes:
+- a: 2
+- automatizar: 2
+- com: 2
+- dia: 2
+- e: 2
