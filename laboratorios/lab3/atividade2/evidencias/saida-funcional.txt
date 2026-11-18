@@ -1,0 +1,3 @@
+Lista: [2, 5, 8, 11, 14]
+Números pares: [2, 8, 14]
+Média: 8.0
