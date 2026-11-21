@@ -1,0 +1,38 @@
+==================================================
+      MINI-COMPILADOR DE EXPRESSÕES ARITMÉTICAS   
+==================================================
+Expressão de entrada: 2+3*5
+
+--- 1. Análise Léxica (Tokens) ---
+[NUM(2), PLUS, NUM(3), MUL, NUM(5)]
+
+--- 2. Análise Sintática (Árvore de Sintaxe - AST) ---
+(+)
+├── 2
+└── (*)
+   ├── 3
+   └── 5
+
+--- 3. Representação Intermediária (JSON) ---
+{
+  "type": "Add",
+  "left": {
+    "type": "Number",
+    "value": 2
+  },
+  "right": {
+    "type": "Multiply",
+    "left": {
+      "type": "Number",
+      "value": 3
+    },
+    "right": {
+      "type": "Number",
+      "value": 5
+    }
+  }
+}
+
+--- 4. Avaliação Semântica (Resultado) ---
+Resultado computado: 17
+==================================================

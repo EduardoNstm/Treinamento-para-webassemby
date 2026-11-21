@@ -1,0 +1,19 @@
+{
+  "type": "Add",
+  "left": {
+    "type": "Number",
+    "value": 2
+  },
+  "right": {
+    "type": "Multiply",
+    "left": {
+      "type": "Number",
+      "value": 3
+    },
+    "right": {
+      "type": "Number",
+      "value": 5
+    }
+  }
+}
+

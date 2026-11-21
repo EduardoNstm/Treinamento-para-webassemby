@@ -1,0 +1,6 @@
+# Binários e arquivos temporários de compilação
+__pycache__/
+*.pyc
+*.class
+atividade2/fibonacci
+
