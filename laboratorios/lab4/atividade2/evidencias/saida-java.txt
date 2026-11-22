@@ -1,0 +1,5 @@
+$ time java Fibonacci
+Fibonacci(40) = 102334155
+
+Tempo médio (5 rodadas): 41.79 ms
+Tempos observados: [37.32, 38.52, 46.03, 45.22, 41.87] ms
