@@ -1,0 +1,19 @@
+==================================================
+  CADASTRO DE CONSUMIDORES — PARADIGMA ESTRUTURADO
+==================================================
+
+--- 1. Registrando Consumidores ---
+4 consumidores registrados com sucesso.
+
+--- 2. Listagem de Todos os Consumidores ---
+Total de consumidores registrados: 4
+- Nome: Ana Silva | Endereço: Rua das Flores, 120 | Cidade: São Paulo
+- Nome: Carlos Oliveira | Endereço: Av. Central, 450 | Cidade: Belo Horizonte
+- Nome: Beatriz Costa | Endereço: Rua Bahia, 88 | Cidade: São Paulo
+- Nome: Daniel Santos | Endereço: Praça da Sé, 10 | Cidade: Rio de Janeiro
+
+--- 3. Busca de Consumidores na Cidade 'São Paulo' ---
+Encontrado(s) 2 consumidor(es) em São Paulo:
+- Nome: Ana Silva | Endereço: Rua das Flores, 120 | Cidade: São Paulo
+- Nome: Beatriz Costa | Endereço: Rua Bahia, 88 | Cidade: São Paulo
+==================================================
