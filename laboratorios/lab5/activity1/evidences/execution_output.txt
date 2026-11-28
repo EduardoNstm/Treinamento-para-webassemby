@@ -1,0 +1,56 @@
+$ python3 interpreter.py
+=== Valid Expressions ===
+Expression: 3 + 5 - 2
+Tokens: ['3', '+', '5', '-', '2']
+Result: 6
+
+Expression: 10 - 3 + 1
+Tokens: ['10', '-', '3', '+', '1']
+Result: 8
+
+Expression: 3 + 5 * 2
+Tokens: ['3', '+', '5', '*', '2']
+Result: 13
+
+Expression: 20 / 4 + 1
+Tokens: ['20', '/', '4', '+', '1']
+Result: 6
+
+Expression: (3 + 5) * 2
+Tokens: ['(', '3', '+', '5', ')', '*', '2']
+Result: 16
+
+Expression: -4 + 10 / 2
+Tokens: ['-4', '+', '10', '/', '2']
+Result: 1
+
+Expression: 12 - ( 3 + 2 ) * 2
+Tokens: ['12', '-', '(', '3', '+', '2', ')', '*', '2']
+Result: 2
+
+=== Error Handling Checks ===
+Expression: 3 + * 2
+Error: Unexpected token '*' at token index 2.
+
+Expression: 10 / 0
+Error: Division by zero is not allowed.
+
+Expression: 3 & 2
+Error: Invalid character '&' at position 2.
+
+Expression: (3 + 5
+Error: Missing closing parenthesis ')'.
+
+$ python3 -m unittest test_interpreter.py -v
+test_negative_numbers_and_unary_minus (test_interpreter.InterpreterTests.test_negative_numbers_and_unary_minus) ... ok
+test_non_integer_division (test_interpreter.InterpreterTests.test_non_integer_division) ... ok
+test_parentheses_and_extra_whitespace (test_interpreter.InterpreterTests.test_parentheses_and_extra_whitespace) ... ok
+test_rejects_empty_token_list (test_interpreter.InterpreterTests.test_rejects_empty_token_list) ... ok
+test_rejects_invalid_inputs (test_interpreter.InterpreterTests.test_rejects_invalid_inputs) ... ok
+test_required_expressions (test_interpreter.InterpreterTests.test_required_expressions) ... ok
+test_tokenize_without_spaces (test_interpreter.InterpreterTests.test_tokenize_without_spaces) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
