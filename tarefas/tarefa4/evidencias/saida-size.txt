@@ -1,0 +1,31 @@
+$ size programa1_O0 programa1_O1 programa1_O2 programa1_O3 programa1_Os programa1_Oz
+   text	   data	    bss	    dec	    hex	filename
+   1472	    584	      8	   2064	    810	programa1_O0
+   1360	    584	      8	   1952	    7a0	programa1_O1
+   1360	    584	      8	   1952	    7a0	programa1_O2
+   1360	    584	      8	   1952	    7a0	programa1_O3
+   1344	    584	      8	   1936	    790	programa1_Os
+   1350	    584	      8	   1942	    796	programa1_Oz
+
+$ size programa2_O0 programa2_O1 programa2_O2 programa2_O3 programa2_Os programa2_Oz
+   text	   data	    bss	    dec	    hex	filename
+   1408	    584	      8	   2000	    7d0	programa2_O0
+   1311	    584	      8	   1903	    76f	programa2_O1
+   1311	    584	      8	   1903	    76f	programa2_O2
+   1311	    584	      8	   1903	    76f	programa2_O3
+   1307	    584	      8	   1899	    76b	programa2_Os
+   1307	    584	      8	   1899	    76b	programa2_Oz
+
+$ ls -lh programa1_O* programa2_O*
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_O0
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_O1
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_O2
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_O3
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_Os
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa1_Oz
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_O0
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_O1
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_O2
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_O3
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_Os
+-rwxrwxrwx 1 eduardo eduardo 16K nov 22 22:33 programa2_Oz

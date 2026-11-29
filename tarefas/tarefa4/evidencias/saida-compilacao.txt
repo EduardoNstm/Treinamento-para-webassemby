@@ -1,0 +1,26 @@
+$ clang programa1_aritmetica.c -O0 -o programa1_O0
+$ clang programa1_aritmetica.c -O1 -o programa1_O1
+$ clang programa1_aritmetica.c -O2 -o programa1_O2
+$ clang programa1_aritmetica.c -O3 -o programa1_O3
+$ clang programa1_aritmetica.c -Os -o programa1_Os
+$ clang programa1_aritmetica.c -Oz -o programa1_Oz
+
+$ clang programa2_loop.c -O0 -o programa2_O0
+$ clang programa2_loop.c -O1 -o programa2_O1
+$ clang programa2_loop.c -O2 -o programa2_O2
+$ clang programa2_loop.c -O3 -o programa2_O3
+$ clang programa2_loop.c -Os -o programa2_Os
+$ clang programa2_loop.c -Oz -o programa2_Oz
+
+$ clang -S -emit-llvm programa1_aritmetica.c -O0 -o evidencias/programa1_O0.ll
+$ clang -S -emit-llvm programa1_aritmetica.c -O2 -o evidencias/programa1_O2.ll
+$ clang -S -emit-llvm programa1_aritmetica.c -O3 -o evidencias/programa1_O3.ll
+
+$ clang -S -emit-llvm programa2_loop.c -O0 -o evidencias/programa2_O0.ll
+$ clang -S -emit-llvm programa2_loop.c -O2 -o evidencias/programa2_O2.ll
+$ clang -S -emit-llvm programa2_loop.c -O3 -o evidencias/programa2_O3.ll
+
+$ clang -S programa1_aritmetica.c -O0 -o evidencias/programa1_O0.s
+$ clang -S programa1_aritmetica.c -O2 -o evidencias/programa1_O2.s
+$ clang -S programa2_loop.c -O0 -o evidencias/programa2_O0.s
+$ clang -S programa2_loop.c -O2 -o evidencias/programa2_O2.s

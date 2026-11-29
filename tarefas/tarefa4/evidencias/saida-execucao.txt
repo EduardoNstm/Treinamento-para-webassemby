@@ -1,0 +1,8 @@
+$ ./programa1_O0
+Resultado: 24
+$ ./programa1_O2
+Resultado: 24
+$ ./programa2_O0
+Suma: 1783293664
+$ ./programa2_O3
+Suma: 1783293664
