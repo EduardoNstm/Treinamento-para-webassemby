@@ -1,0 +1,10 @@
+# ToyLang sample program
+PRINT "Hello, World!"
+SUM 3, 7
+SUB 10, 4
+MUL 6, 7
+DIV 20, 4
+LET score = 15
+SUM score, 5
+PRINT score
+

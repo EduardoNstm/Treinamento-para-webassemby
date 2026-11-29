@@ -1,0 +1,43 @@
+$ cat program.txt
+# ToyLang sample program
+PRINT "Hello, World!"
+SUM 3, 7
+SUB 10, 4
+MUL 6, 7
+DIV 20, 4
+LET score = 15
+SUM score, 5
+PRINT score
+
+$ python3 transpiler.py
+Transpilation completed: program.txt -> output.js (9 lines)
+
+$ cat output.js
+// ToyLang sample program
+console.log("Hello, World!");
+console.log(3 + 7);
+console.log(10 - 4);
+console.log(6 * 7);
+console.log(20 / 4);
+let score = 15;
+console.log(score + 5);
+console.log(score);
+
+$ node output.js
+Hello, World!
+[33m10[39m
+[33m6[39m
+[33m42[39m
+[33m5[39m
+[33m20[39m
+[33m15[39m
+
+$ python3 -m unittest test_transpiler.py -v
+test_end_to_end_transpilation_and_node_execution (test_transpiler.TranspilerTests.test_end_to_end_transpilation_and_node_execution) ... ok
+test_handles_unknown_and_malformed_lines_as_comments (test_transpiler.TranspilerTests.test_handles_unknown_and_malformed_lines_as_comments) ... ok
+test_transpiles_supported_instructions (test_transpiler.TranspilerTests.test_transpiles_supported_instructions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.024s
+
+OK
