@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Numeric Metrics | WebAssembly Lab</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+    <main>
+        <header class="page-header">
+            <h1>Numeric Metrics</h1>
+            <p id="runtime-status" class="runtime-status" role="status">Loading WebAssembly</p>
+        </header>
+        <p class="intro">Calculate five metrics for a list of integers using a WebAssembly module.</p>
+
+        <form id="metrics-form" class="input-panel" novalidate>
+            <div>
+                <label for="numbers">Numbers</label>
+                <textarea id="numbers" name="numbers" rows="3" maxlength="120000"
+                    spellcheck="false" aria-describedby="numbers-hint" required>4, 12, -3, 8, 15, 6</textarea>
+                <p id="numbers-hint" class="hint">Separate signed 32-bit integers with commas.</p>
+            </div>
+            <div class="controls">
+                <div>
+                    <label for="threshold">Threshold</label>
+                    <input id="threshold" name="threshold" type="text" inputmode="numeric"
+                        value="7" maxlength="20" aria-describedby="threshold-hint" required>
+                    <p id="threshold-hint" class="hint">Counts values strictly greater than this number.</p>
+                </div>
+                <button id="calculate" type="submit" disabled>Calculate metrics</button>
+            </div>
+        </form>
+
+        <p id="message" class="error" role="alert" hidden></p>
+
+        <section id="results" aria-labelledby="results-title" aria-live="polite" hidden>
+            <div class="results-header">
+                <h2 id="results-title">Results</h2>
+                <p id="result-summary"></p>
+            </div>
+            <dl class="metrics">
+                <div><dt>Average</dt><dd id="average"></dd></div>
+                <div><dt>Maximum</dt><dd id="maximum"></dd></div>
+                <div><dt>Above threshold</dt><dd id="above"></dd></div>
+                <div><dt>Minimum</dt><dd id="minimum"></dd></div>
+                <div><dt>Range</dt><dd id="range"></dd></div>
+            </dl>
+        </section>
+    </main>
+</body>
+</html>
