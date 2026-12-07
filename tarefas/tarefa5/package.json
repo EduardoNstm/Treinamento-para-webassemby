@@ -1,0 +1,14 @@
+{
+  "name": "task5-modern-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern JavaScript calculator and Babel transpilation exercise",
+  "scripts": {
+    "build": "babel calculator.js --out-file calculator.transpiled.js"
+  },
+  "devDependencies": {
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5"
+  }
+}
