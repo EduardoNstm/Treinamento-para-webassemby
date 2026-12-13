@@ -1,0 +1,873 @@
+{
+  "inputs": {
+    "src/normalize-names.js": {
+      "bytes": 130,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_freeGlobal.js": {
+      "bytes": 173,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_root.js": {
+      "bytes": 300,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_freeGlobal.js",
+          "kind": "require-call",
+          "original": "./_freeGlobal"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Symbol.js": {
+      "bytes": 118,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getRawTag.js": {
+      "bytes": 1139,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_objectToString.js": {
+      "bytes": 565,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseGetTag.js": {
+      "bytes": 792,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        },
+        {
+          "path": "node_modules/lodash/_getRawTag.js",
+          "kind": "require-call",
+          "original": "./_getRawTag"
+        },
+        {
+          "path": "node_modules/lodash/_objectToString.js",
+          "kind": "require-call",
+          "original": "./_objectToString"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isObject.js": {
+      "bytes": 733,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isFunction.js": {
+      "bytes": 993,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_coreJsData.js": {
+      "bytes": 157,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isMasked.js": {
+      "bytes": 564,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_coreJsData.js",
+          "kind": "require-call",
+          "original": "./_coreJsData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_toSource.js": {
+      "bytes": 556,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsNative.js": {
+      "bytes": 1417,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isFunction.js",
+          "kind": "require-call",
+          "original": "./isFunction"
+        },
+        {
+          "path": "node_modules/lodash/_isMasked.js",
+          "kind": "require-call",
+          "original": "./_isMasked"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        },
+        {
+          "path": "node_modules/lodash/_toSource.js",
+          "kind": "require-call",
+          "original": "./_toSource"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getValue.js": {
+      "bytes": 325,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getNative.js": {
+      "bytes": 483,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsNative.js",
+          "kind": "require-call",
+          "original": "./_baseIsNative"
+        },
+        {
+          "path": "node_modules/lodash/_getValue.js",
+          "kind": "require-call",
+          "original": "./_getValue"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_nativeCreate.js": {
+      "bytes": 187,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashClear.js": {
+      "bytes": 281,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashDelete.js": {
+      "bytes": 445,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashGet.js": {
+      "bytes": 772,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashHas.js": {
+      "bytes": 626,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashSet.js": {
+      "bytes": 598,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Hash.js": {
+      "bytes": 747,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_hashClear.js",
+          "kind": "require-call",
+          "original": "./_hashClear"
+        },
+        {
+          "path": "node_modules/lodash/_hashDelete.js",
+          "kind": "require-call",
+          "original": "./_hashDelete"
+        },
+        {
+          "path": "node_modules/lodash/_hashGet.js",
+          "kind": "require-call",
+          "original": "./_hashGet"
+        },
+        {
+          "path": "node_modules/lodash/_hashHas.js",
+          "kind": "require-call",
+          "original": "./_hashHas"
+        },
+        {
+          "path": "node_modules/lodash/_hashSet.js",
+          "kind": "require-call",
+          "original": "./_hashSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheClear.js": {
+      "bytes": 218,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/eq.js": {
+      "bytes": 799,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_assocIndexOf.js": {
+      "bytes": 487,
+      "imports": [
+        {
+          "path": "node_modules/lodash/eq.js",
+          "kind": "require-call",
+          "original": "./eq"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheDelete.js": {
+      "bytes": 775,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheGet.js": {
+      "bytes": 420,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheHas.js": {
+      "bytes": 403,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheSet.js": {
+      "bytes": 553,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_ListCache.js": {
+      "bytes": 869,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_listCacheClear.js",
+          "kind": "require-call",
+          "original": "./_listCacheClear"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheDelete.js",
+          "kind": "require-call",
+          "original": "./_listCacheDelete"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheGet.js",
+          "kind": "require-call",
+          "original": "./_listCacheGet"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheHas.js",
+          "kind": "require-call",
+          "original": "./_listCacheHas"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheSet.js",
+          "kind": "require-call",
+          "original": "./_listCacheSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Map.js": {
+      "bytes": 195,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheClear.js": {
+      "bytes": 393,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Hash.js",
+          "kind": "require-call",
+          "original": "./_Hash"
+        },
+        {
+          "path": "node_modules/lodash/_ListCache.js",
+          "kind": "require-call",
+          "original": "./_ListCache"
+        },
+        {
+          "path": "node_modules/lodash/_Map.js",
+          "kind": "require-call",
+          "original": "./_Map"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isKeyable.js": {
+      "bytes": 430,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getMapData.js": {
+      "bytes": 400,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_isKeyable.js",
+          "kind": "require-call",
+          "original": "./_isKeyable"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheDelete.js": {
+      "bytes": 450,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheGet.js": {
+      "bytes": 330,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheHas.js": {
+      "bytes": 382,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheSet.js": {
+      "bytes": 489,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_MapCache.js": {
+      "bytes": 869,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_mapCacheClear.js",
+          "kind": "require-call",
+          "original": "./_mapCacheClear"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheDelete.js",
+          "kind": "require-call",
+          "original": "./_mapCacheDelete"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheGet.js",
+          "kind": "require-call",
+          "original": "./_mapCacheGet"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheHas.js",
+          "kind": "require-call",
+          "original": "./_mapCacheHas"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheSet.js",
+          "kind": "require-call",
+          "original": "./_mapCacheSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_setCacheAdd.js": {
+      "bytes": 424,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_setCacheHas.js": {
+      "bytes": 317,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_SetCache.js": {
+      "bytes": 632,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_MapCache.js",
+          "kind": "require-call",
+          "original": "./_MapCache"
+        },
+        {
+          "path": "node_modules/lodash/_setCacheAdd.js",
+          "kind": "require-call",
+          "original": "./_setCacheAdd"
+        },
+        {
+          "path": "node_modules/lodash/_setCacheHas.js",
+          "kind": "require-call",
+          "original": "./_setCacheHas"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseFindIndex.js": {
+      "bytes": 766,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsNaN.js": {
+      "bytes": 296,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_strictIndexOf.js": {
+      "bytes": 600,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIndexOf.js": {
+      "bytes": 659,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseFindIndex.js",
+          "kind": "require-call",
+          "original": "./_baseFindIndex"
+        },
+        {
+          "path": "node_modules/lodash/_baseIsNaN.js",
+          "kind": "require-call",
+          "original": "./_baseIsNaN"
+        },
+        {
+          "path": "node_modules/lodash/_strictIndexOf.js",
+          "kind": "require-call",
+          "original": "./_strictIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayIncludes.js": {
+      "bytes": 526,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIndexOf.js",
+          "kind": "require-call",
+          "original": "./_baseIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayIncludesWith.js": {
+      "bytes": 615,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cacheHas.js": {
+      "bytes": 337,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Set.js": {
+      "bytes": 195,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/noop.js": {
+      "bytes": 250,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_setToArray.js": {
+      "bytes": 345,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_createSet.js": {
+      "bytes": 501,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Set.js",
+          "kind": "require-call",
+          "original": "./_Set"
+        },
+        {
+          "path": "node_modules/lodash/noop.js",
+          "kind": "require-call",
+          "original": "./noop"
+        },
+        {
+          "path": "node_modules/lodash/_setToArray.js",
+          "kind": "require-call",
+          "original": "./_setToArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseUniq.js": {
+      "bytes": 1909,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_SetCache.js",
+          "kind": "require-call",
+          "original": "./_SetCache"
+        },
+        {
+          "path": "node_modules/lodash/_arrayIncludes.js",
+          "kind": "require-call",
+          "original": "./_arrayIncludes"
+        },
+        {
+          "path": "node_modules/lodash/_arrayIncludesWith.js",
+          "kind": "require-call",
+          "original": "./_arrayIncludesWith"
+        },
+        {
+          "path": "node_modules/lodash/_cacheHas.js",
+          "kind": "require-call",
+          "original": "./_cacheHas"
+        },
+        {
+          "path": "node_modules/lodash/_createSet.js",
+          "kind": "require-call",
+          "original": "./_createSet"
+        },
+        {
+          "path": "node_modules/lodash/_setToArray.js",
+          "kind": "require-call",
+          "original": "./_setToArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/uniq.js": {
+      "bytes": 688,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseUniq.js",
+          "kind": "require-call",
+          "original": "./_baseUniq"
+        }
+      ],
+      "format": "cjs"
+    },
+    "src/unique-names.js": {
+      "bytes": 129,
+      "imports": [
+        {
+          "path": "node_modules/lodash/uniq.js",
+          "kind": "require-call",
+          "original": "lodash/uniq"
+        }
+      ],
+      "format": "cjs"
+    },
+    "src/index.js": {
+      "bytes": 242,
+      "imports": [
+        {
+          "path": "src/normalize-names.js",
+          "kind": "require-call",
+          "original": "./normalize-names"
+        },
+        {
+          "path": "src/unique-names.js",
+          "kind": "require-call",
+          "original": "./unique-names"
+        }
+      ],
+      "format": "cjs"
+    }
+  },
+  "outputs": {
+    "dist/bundle.js": {
+      "imports": [],
+      "exports": [],
+      "entryPoint": "src/index.js",
+      "inputs": {
+        "src/normalize-names.js": {
+          "bytesInOutput": 265
+        },
+        "node_modules/lodash/_freeGlobal.js": {
+          "bytesInOutput": 236
+        },
+        "node_modules/lodash/_root.js": {
+          "bytesInOutput": 319
+        },
+        "node_modules/lodash/_Symbol.js": {
+          "bytesInOutput": 191
+        },
+        "node_modules/lodash/_getRawTag.js": {
+          "bytesInOutput": 855
+        },
+        "node_modules/lodash/_objectToString.js": {
+          "bytesInOutput": 335
+        },
+        "node_modules/lodash/_baseGetTag.js": {
+          "bytesInOutput": 652
+        },
+        "node_modules/lodash/isObject.js": {
+          "bytesInOutput": 273
+        },
+        "node_modules/lodash/isFunction.js": {
+          "bytesInOutput": 607
+        },
+        "node_modules/lodash/_coreJsData.js": {
+          "bytesInOutput": 220
+        },
+        "node_modules/lodash/_isMasked.js": {
+          "bytesInOutput": 451
+        },
+        "node_modules/lodash/_toSource.js": {
+          "bytesInOutput": 466
+        },
+        "node_modules/lodash/_baseIsNative.js": {
+          "bytesInOutput": 1006
+        },
+        "node_modules/lodash/_getValue.js": {
+          "bytesInOutput": 229
+        },
+        "node_modules/lodash/_getNative.js": {
+          "bytesInOutput": 359
+        },
+        "node_modules/lodash/_nativeCreate.js": {
+          "bytesInOutput": 239
+        },
+        "node_modules/lodash/_hashClear.js": {
+          "bytesInOutput": 300
+        },
+        "node_modules/lodash/_hashDelete.js": {
+          "bytesInOutput": 299
+        },
+        "node_modules/lodash/_hashGet.js": {
+          "bytesInOutput": 586
+        },
+        "node_modules/lodash/_hashHas.js": {
+          "bytesInOutput": 420
+        },
+        "node_modules/lodash/_hashSet.js": {
+          "bytesInOutput": 443
+        },
+        "node_modules/lodash/_Hash.js": {
+          "bytesInOutput": 739
+        },
+        "node_modules/lodash/_listCacheClear.js": {
+          "bytesInOutput": 237
+        },
+        "node_modules/lodash/eq.js": {
+          "bytesInOutput": 221
+        },
+        "node_modules/lodash/_assocIndexOf.js": {
+          "bytesInOutput": 378
+        },
+        "node_modules/lodash/_listCacheDelete.js": {
+          "bytesInOutput": 625
+        },
+        "node_modules/lodash/_listCacheGet.js": {
+          "bytesInOutput": 347
+        },
+        "node_modules/lodash/_listCacheHas.js": {
+          "bytesInOutput": 284
+        },
+        "node_modules/lodash/_listCacheSet.js": {
+          "bytesInOutput": 455
+        },
+        "node_modules/lodash/_ListCache.js": {
+          "bytesInOutput": 859
+        },
+        "node_modules/lodash/_Map.js": {
+          "bytesInOutput": 229
+        },
+        "node_modules/lodash/_mapCacheClear.js": {
+          "bytesInOutput": 439
+        },
+        "node_modules/lodash/_isKeyable.js": {
+          "bytesInOutput": 339
+        },
+        "node_modules/lodash/_getMapData.js": {
+          "bytesInOutput": 345
+        },
+        "node_modules/lodash/_mapCacheDelete.js": {
+          "bytesInOutput": 352
+        },
+        "node_modules/lodash/_mapCacheGet.js": {
+          "bytesInOutput": 269
+        },
+        "node_modules/lodash/_mapCacheHas.js": {
+          "bytesInOutput": 269
+        },
+        "node_modules/lodash/_mapCacheSet.js": {
+          "bytesInOutput": 382
+        },
+        "node_modules/lodash/_MapCache.js": {
+          "bytesInOutput": 835
+        },
+        "node_modules/lodash/_setCacheAdd.js": {
+          "bytesInOutput": 304
+        },
+        "node_modules/lodash/_setCacheHas.js": {
+          "bytesInOutput": 222
+        },
+        "node_modules/lodash/_SetCache.js": {
+          "bytesInOutput": 590
+        },
+        "node_modules/lodash/_baseFindIndex.js": {
+          "bytesInOutput": 466
+        },
+        "node_modules/lodash/_baseIsNaN.js": {
+          "bytesInOutput": 205
+        },
+        "node_modules/lodash/_strictIndexOf.js": {
+          "bytesInOutput": 395
+        },
+        "node_modules/lodash/_baseIndexOf.js": {
+          "bytesInOutput": 456
+        },
+        "node_modules/lodash/_arrayIncludes.js": {
+          "bytesInOutput": 356
+        },
+        "node_modules/lodash/_arrayIncludesWith.js": {
+          "bytesInOutput": 432
+        },
+        "node_modules/lodash/_cacheHas.js": {
+          "bytesInOutput": 205
+        },
+        "node_modules/lodash/_Set.js": {
+          "bytesInOutput": 229
+        },
+        "node_modules/lodash/noop.js": {
+          "bytesInOutput": 149
+        },
+        "node_modules/lodash/_setToArray.js": {
+          "bytesInOutput": 328
+        },
+        "node_modules/lodash/_createSet.js": {
+          "bytesInOutput": 408
+        },
+        "node_modules/lodash/_baseUniq.js": {
+          "bytesInOutput": 1772
+        },
+        "node_modules/lodash/uniq.js": {
+          "bytesInOutput": 252
+        },
+        "src/unique-names.js": {
+          "bytesInOutput": 246
+        },
+        "src/index.js": {
+          "bytesInOutput": 227
+        }
+      },
+      "bytes": 26000
+    }
+  }
+}
