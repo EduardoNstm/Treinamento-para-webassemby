@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1380" viewBox="0 0 1160 1380" role="img" aria-labelledby="title desc">
+<title id="title">DevSecOps for the name processor</title><desc id="desc">Start at Plan. Read down the left column, cross at Publish, then read up the right column. Dashed paths lead to corrections, reapproval, rollback or a new issue.</desc>
+<defs><marker id="tip0" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 1L13 7L0 13Z" fill="#07695f"/></marker><marker id="tip1" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 1L13 7L0 13Z" fill="#963f27"/></marker></defs>
+<rect width="1160" height="1380" fill="#fff"/><g font-family="Lato,Arial,sans-serif" fill="#102e43">
+<g id="PLAN">
+<rect x="14" y="24" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="36" width="46" height="34" rx="6" fill="#102e43" stroke="none" stroke-width="2.4"/>
+<text x="53" y="60" font-size="21" font-weight="900" text-anchor="middle" fill="white">01</text>
+<text x="88" y="61" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Plan</text>
+<text x="35" y="94" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Agree on one line per name</text>
+<text x="35" y="121" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Keep the first occurrence</text>
+<text x="35" y="149" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Team records input and log risks</text>
+</g>
+<g id="CODE">
+<rect x="14" y="212" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="224" width="46" height="34" rx="6" fill="#102e43" stroke="none" stroke-width="2.4"/>
+<text x="53" y="248" font-size="21" font-weight="900" text-anchor="middle" fill="white">02</text>
+<text x="88" y="249" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Develop and review</text>
+<text x="35" y="282" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Git commit and push</text>
+<text x="35" y="309" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Review a GitLab merge request</text>
+<text x="35" y="337" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Review SAST and secret reports</text>
+</g>
+<g id="INSTALL">
+<rect x="14" y="400" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="412" width="46" height="34" rx="6" fill="#102e43" stroke="none" stroke-width="2.4"/>
+<text x="53" y="436" font-size="21" font-weight="900" text-anchor="middle" fill="white">03</text>
+<text x="88" y="437" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Install</text>
+<text x="35" y="470" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">npm ci from package-lock.json</text>
+<text x="35" y="497" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Use a clean runner</text>
+<text x="35" y="525" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · SCA report on locked versions</text>
+</g>
+<g id="TEST">
+<rect x="14" y="588" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="600" width="46" height="34" rx="6" fill="#102e43" stroke="none" stroke-width="2.4"/>
+<text x="53" y="624" font-size="21" font-weight="900" text-anchor="middle" fill="white">04</text>
+<text x="88" y="625" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Test</text>
+<text x="35" y="658" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Node unit test · “ Ana ” → “ana”</text>
+<text x="35" y="685" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Integration · normalize before uniq</text>
+<text x="35" y="713" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Rerun scans after every fix</text>
+</g>
+<g id="CI">
+<path d="M226 759l212 85 -212 85 -212 -85Z" fill="#fff5df" stroke="#8a5914" stroke-width="2.6"/>
+<text x="226" y="825" font-size="22" font-weight="900" text-anchor="middle" fill="#573714">Review and tests pass?</text>
+<text x="226" y="851" font-size="20" font-weight="650" text-anchor="middle" fill="#573714">Merge and rerun on main</text>
+<text x="226" y="877" font-size="20" font-weight="650" text-anchor="middle" fill="#07695f">SEC · SCA and SAST clear?</text>
+</g>
+<g id="BUILD">
+<rect x="14" y="964" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="976" width="46" height="34" rx="6" fill="#102e43" stroke="none" stroke-width="2.4"/>
+<text x="53" y="1000" font-size="21" font-weight="900" text-anchor="middle" fill="white">05</text>
+<text x="88" y="1001" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Build on main</text>
+<text x="35" y="1034" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">npm run build with esbuild</text>
+<text x="35" y="1061" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Write dist/bundle.min.js</text>
+<text x="35" y="1089" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Record SHA-256 in trusted CI</text>
+</g>
+<g id="PUBLISH">
+<rect x="14" y="1152" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="30" y="1164" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="53" y="1188" font-size="21" font-weight="900" text-anchor="middle" fill="white">06</text>
+<text x="88" y="1189" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Publish</text>
+<text x="35" y="1222" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Store bundle, version and SHA-256</text>
+<text x="35" y="1249" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Retain the last approved version</text>
+<text x="35" y="1277" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · CI blocks a hash mismatch</text>
+</g>
+<g id="STAGE">
+<rect x="722" y="1152" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="738" y="1164" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="761" y="1188" font-size="21" font-weight="900" text-anchor="middle" fill="white">07</text>
+<text x="796" y="1189" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Stage and accept</text>
+<text x="743" y="1222" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Acceptance · run the bundle</text>
+<text x="743" y="1249" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Expect ana, then bruno</text>
+<text x="743" y="1277" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · QA checks bad input and logs</text>
+</g>
+<g id="ACCEPT">
+<path d="M934 947l212 85 -212 85 -212 -85Z" fill="#fff5df" stroke="#8a5914" stroke-width="2.6"/>
+<text x="934" y="1013" font-size="22" font-weight="900" text-anchor="middle" fill="#573714">Release checks pass?</text>
+<text x="934" y="1039" font-size="20" font-weight="650" text-anchor="middle" fill="#573714">Output and hash match?</text>
+<text x="934" y="1065" font-size="20" font-weight="650" text-anchor="middle" fill="#07695f">SEC · Safe logs and input?</text>
+</g>
+<g id="RELEASE">
+<rect x="722" y="776" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="738" y="788" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="761" y="812" font-size="21" font-weight="900" text-anchor="middle" fill="white">08</text>
+<text x="796" y="813" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Release decision</text>
+<text x="743" y="846" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Delivery · manual approval</text>
+<text x="743" y="873" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Deployment · automatic</text>
+<text x="743" y="901" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Only authorized identities</text>
+</g>
+<g id="PROD">
+<rect x="722" y="588" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="738" y="600" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="761" y="624" font-size="21" font-weight="900" text-anchor="middle" fill="white">09</text>
+<text x="796" y="625" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Production</text>
+<text x="743" y="658" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Promote the same file</text>
+<text x="743" y="685" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Verify SHA-256 and record version</text>
+<text x="743" y="713" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Audit identity and decision</text>
+</g>
+<g id="WATCH">
+<rect x="722" y="400" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="738" y="412" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="761" y="436" font-size="21" font-weight="900" text-anchor="middle" fill="white">10</text>
+<text x="796" y="437" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Monitor</text>
+<text x="743" y="470" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Run a smoke test</text>
+<text x="743" y="497" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Check output and exit status</text>
+<text x="743" y="525" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Operations reviews alerts</text>
+</g>
+<g id="HEALTH">
+<path d="M934 195l212 85 -212 85 -212 -85Z" fill="#fff5df" stroke="#8a5914" stroke-width="2.6"/>
+<text x="934" y="261" font-size="22" font-weight="900" text-anchor="middle" fill="#573714">Healthy?</text>
+<text x="934" y="287" font-size="20" font-weight="650" text-anchor="middle" fill="#573714">Output and status OK?</text>
+<text x="934" y="313" font-size="20" font-weight="650" text-anchor="middle" fill="#07695f">SEC · Alerts clear?</text>
+</g>
+<g id="FEEDBACK">
+<rect x="722" y="24" width="424" height="136" rx="10" fill="#f1f7f7" stroke="#54787d" stroke-width="2.4"/>
+<rect x="738" y="36" width="46" height="34" rx="6" fill="#07695f" stroke="none" stroke-width="2.4"/>
+<text x="761" y="60" font-size="21" font-weight="900" text-anchor="middle" fill="white">11</text>
+<text x="796" y="61" font-size="25" font-weight="900" text-anchor="start" fill="#102e43">Feedback</text>
+<text x="743" y="94" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Record the result and user reports</text>
+<text x="743" y="121" font-size="22" font-weight="500" text-anchor="start" fill="#102e43">Create a follow-up issue</text>
+<text x="743" y="149" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC · Team updates risk notes</text>
+</g>
+<g id="FIX">
+<rect x="495" y="748" width="170" height="192" rx="10" fill="#fff2ed" stroke="#963f27" stroke-width="2.4"/>
+<text x="580" y="788.5" font-size="22" font-weight="900" text-anchor="middle" fill="#963f27">Fix and retry</text>
+<text x="580" y="813.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">Author revises</text>
+<text x="580" y="838.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">the change</text>
+<text x="580" y="863.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">SCA · update</text>
+<text x="580" y="888.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">package and</text>
+<text x="580" y="913.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">lockfile</text>
+</g>
+<g id="HOLD">
+<rect x="525" y="511" width="170" height="142" rx="10" fill="#fff2ed" stroke="#963f27" stroke-width="2.4"/>
+<text x="610" y="551.5" font-size="22" font-weight="900" text-anchor="middle" fill="#963f27">On hold</text>
+<text x="610" y="576.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">Keep current</text>
+<text x="610" y="601.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">version</text>
+<text x="610" y="626.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">Log denial</text>
+</g>
+<g id="ROLL">
+<rect x="495" y="166" width="170" height="146" rx="10" fill="#fff2ed" stroke="#963f27" stroke-width="2.4"/>
+<text x="580" y="208.5" font-size="22" font-weight="900" text-anchor="middle" fill="#963f27">Roll back</text>
+<text x="580" y="233.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">Restore prior</text>
+<text x="580" y="258.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">version, retest</text>
+<text x="580" y="283.5" font-size="20" font-weight="550" text-anchor="middle" fill="#963f27">Log incident</text>
+</g>
+<g data-from="PLAN" data-to="CODE"><path d="M226 160 V212" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="CODE" data-to="INSTALL"><path d="M226 348 V400" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="241" y="381" font-size="19" font-weight="800" text-anchor="start" fill="#07695f">Push</text>
+</g>
+<g data-from="INSTALL" data-to="TEST"><path d="M226 536 V588" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="TEST" data-to="CI"><path d="M226 724 V759" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="CI" data-to="BUILD"><path d="M226 929 V964" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="241" y="945" font-size="19" font-weight="800" text-anchor="start" fill="#07695f">Pass on main</text>
+</g>
+<g data-from="CI" data-to="FIX"><path d="M438 844 H495" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="467" y="831" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Fail</text>
+</g>
+<g data-from="BUILD" data-to="PUBLISH"><path d="M226 1100 V1152" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="241" y="1133" font-size="19" font-weight="800" text-anchor="start" fill="#07695f">Bundle</text>
+</g>
+<g data-from="BUILD" data-to="FIX"><path d="M438 1032 H526 V940" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="481" y="1019" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Error</text>
+</g>
+<g data-from="PUBLISH" data-to="STAGE"><path d="M438 1250 H722" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="580" y="1237" font-size="19" font-weight="800" text-anchor="middle" fill="#07695f">Same file</text>
+</g>
+<g data-from="PUBLISH" data-to="FIX"><path d="M438 1188 H580 V940" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="506" y="1175" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Mismatch</text>
+</g>
+<g data-from="STAGE" data-to="ACCEPT"><path d="M934 1152 V1117" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="ACCEPT" data-to="RELEASE"><path d="M934 947 V912" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="949" y="945" font-size="19" font-weight="800" text-anchor="start" fill="#07695f">Pass</text>
+</g>
+<g data-from="ACCEPT" data-to="FIX"><path d="M722 1032 H636 V940" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="680" y="1019" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Fail</text>
+</g>
+<g data-from="RELEASE" data-to="PROD"><path d="M934 776 V724" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="949" y="757" font-size="18" font-weight="800" text-anchor="start" fill="#07695f">Approved or automatic</text>
+</g>
+<g data-from="PROD" data-to="WATCH"><path d="M934 588 V536" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="WATCH" data-to="HEALTH"><path d="M934 400 V365" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+</g>
+<g data-from="HEALTH" data-to="FEEDBACK"><path d="M934 195 V160" fill="none" stroke="#07695f" stroke-linejoin="round" stroke-width="3" marker-end="url(#tip0)"/>
+<text x="949" y="193" font-size="19" font-weight="800" text-anchor="start" fill="#07695f">Yes</text>
+</g>
+<g data-from="HEALTH" data-to="ROLL"><path d="M722 280 H666" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="694" y="267" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">No</text>
+</g>
+<g data-from="ROLL" data-to="FEEDBACK"><path d="M580 166 V132 H722" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="640" y="120" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Retest result</text>
+</g>
+<g data-from="FEEDBACK" data-to="PLAN"><path d="M722 52 H438" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="580" y="39" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Next issue</text>
+</g>
+<g data-from="FIX" data-to="CODE"><path d="M510 748 V335 H438" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="575" y="369" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">New commit</text>
+</g>
+<g data-from="RELEASE" data-to="HOLD"><path d="M722 798 H686 V734 H559 V653" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="610" y="723" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Denied</text>
+</g>
+<g data-from="HOLD" data-to="RELEASE"><path d="M660 653 V684 H704 V746 H780 V776" fill="none" stroke="#963f27" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#tip1)"/>
+<text x="688" y="675" font-size="19" font-weight="800" text-anchor="middle" fill="#963f27">Retry</text>
+</g>
+<rect x="14" y="1317" width="1132" height="57" rx="8" fill="#edf2f5" stroke="none" stroke-width="2.4"/>
+<rect x="32" y="1335" width="27" height="20" rx="2" fill="white" stroke="#102e43" stroke-width="2.4"/>
+<text x="68" y="1352" font-size="20" font-weight="800" text-anchor="start" fill="#102e43">Stage</text>
+<path d="M192 1345 l18 -12 18 12 -18 12Z" fill="white" stroke="#8a5914" stroke-width="2.5"/>
+<text x="239" y="1352" font-size="20" font-weight="800" text-anchor="start" fill="#102e43">Decision</text>
+<path d="M376 1345h52" stroke="#07695f" stroke-width="3"  marker-end="url(#tip0)"/>
+<text x="442" y="1352" font-size="20" font-weight="800" text-anchor="start" fill="#102e43">Advance</text>
+<path d="M584 1345h52" stroke="#963f27" stroke-width="3" stroke-dasharray="8 4" marker-end="url(#tip1)"/>
+<text x="650" y="1352" font-size="20" font-weight="800" text-anchor="start" fill="#102e43">Return</text>
+<text x="865" y="1352" font-size="20" font-weight="800" text-anchor="start" fill="#07695f">SEC  Security check</text>
+</g></svg>

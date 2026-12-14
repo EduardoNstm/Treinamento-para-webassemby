@@ -1,0 +1,54 @@
+%% Task 7 | CI/CD | The same numbered stages appear in both drawings.
+flowchart TB
+    accTitle: CI/CD for the name processor
+    accDescr: Follow stages 01 to 11. Failed checks return to development. An unhealthy release triggers rollback and a smoke test.
+
+    PLAN["01  Plan<br/>Agree on one line per name<br/>Keep the first occurrence"]
+    CODE["02  Develop and review<br/>Git commit and push<br/>Review a GitLab merge request"]
+    INSTALL["03  Install<br/>npm ci from package-lock.json<br/>Use a clean runner"]
+    TEST["04  Test<br/>Node unit test · “ Ana ” → “ana”<br/>Integration · normalize before uniq"]
+    CI{"Review and tests pass?<br/>Merge and rerun on main"}
+    BUILD["05  Build on main<br/>npm run build with esbuild<br/>Write dist/bundle.min.js"]
+    PUBLISH["06  Publish<br/>Store bundle, version and SHA-256<br/>Retain the last approved version"]
+    STAGE["07  Stage and accept<br/>Acceptance · run the bundle<br/>Expect ana, then bruno"]
+    ACCEPT{"Release checks pass?<br/>Output and hash match?"}
+    RELEASE["08  Release decision<br/>Delivery · manual approval<br/>Deployment · automatic"]
+    PROD["09  Production<br/>Promote the same file<br/>Verify SHA-256 and record version"]
+    WATCH["10  Monitor<br/>Run a smoke test<br/>Check output and exit status"]
+    HEALTH{"Healthy?<br/>Output and status OK?"}
+    FEEDBACK["11  Feedback<br/>Record the result and user reports<br/>Create a follow-up issue"]
+    FIX["Fix and retry<br/>Author revises<br/>the change"]
+    HOLD["On hold<br/>Keep current<br/>version"]
+    ROLL["Roll back<br/>Restore prior<br/>version, retest"]
+
+    PLAN --> CODE
+    CODE -->|Push| INSTALL
+    INSTALL --> TEST
+    TEST --> CI
+    CI -->|Pass on main| BUILD
+    CI -.->|Fail| FIX
+    BUILD -->|Bundle| PUBLISH
+    BUILD -.->|Error| FIX
+    PUBLISH -->|Same file| STAGE
+    PUBLISH -.->|Mismatch| FIX
+    STAGE --> ACCEPT
+    ACCEPT -->|Pass| RELEASE
+    ACCEPT -.->|Fail| FIX
+    RELEASE -->|Approved or automatic| PROD
+    PROD --> WATCH
+    WATCH --> HEALTH
+    HEALTH -->|Yes| FEEDBACK
+    HEALTH -.->|No| ROLL
+    ROLL -.->|Retest result| FEEDBACK
+    FEEDBACK -.->|Next issue| PLAN
+    FIX -.->|New commit| CODE
+    RELEASE -.->|Denied| HOLD
+    HOLD -.->|Retry| RELEASE
+
+    classDef stage fill:#eef6f5,stroke:#17655f,color:#102f42,stroke-width:2px
+    classDef gate fill:#fff5df,stroke:#92611b,color:#482d0f,stroke-width:2px
+    classDef recovery fill:#fff1eb,stroke:#ac4b31,color:#722814,stroke-width:2px
+    class PLAN,CODE,INSTALL,TEST,BUILD,PUBLISH,STAGE,RELEASE,PROD,WATCH,FEEDBACK stage
+    class CI,ACCEPT,HEALTH gate
+    class FIX,ROLL,HOLD recovery
+    linkStyle 5,7,9,12,17,18,19,20,21,22 stroke:#a04127,stroke-dasharray:6 4
