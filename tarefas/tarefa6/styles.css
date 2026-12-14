@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+:root {
+    font: 16px/1.5 "Lato", system-ui, sans-serif;
+    color: #172e39;
+    background: #f4f7f6;
+    --green: #096859;
+    --muted: #506873;
+    --line: #d6e1df;
+}
+body, p, h1, dd, figure, ol { margin: 0; }
+.wrap { width: min(960px, 92%); margin: auto; }
+header { background: white; border-bottom: 1px solid var(--line); }
+header .wrap, figcaption { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+header .wrap { min-height: 66px; flex-wrap: wrap; padding: 12px 0; }
+header strong, #status, figcaption span { display: flex; align-items: center; gap: 9px; }
+#status, figcaption span, #hint, footer { color: var(--muted); font-size: .88rem; }
+#status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+#status[data-state="ready"], .eyebrow { color: var(--green); }
+#status[data-state="failed"], #error { color: #a02b16; }
+.eyebrow { text-transform: uppercase; font-size: .76rem; font-weight: 800; letter-spacing: .14em; margin: 36px 0 5px; }
+h1 { font-size: clamp(2rem, 5vw, 2.85rem); letter-spacing: -.04em; line-height: 1.15; }
+form, section { background: white; border: 1px solid var(--line); border-radius: 15px; margin: 22px 0; }
+form {
+    padding: 22px 26px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 155px 160px;
+    gap: 12px 16px;
+    align-items: end;
+}
+label { font-weight: 700; font-size: .95rem; }
+input, button { border-radius: 8px; height: 48px; width: 100%; font: inherit; }
+input {
+    display: block;
+    margin-top: 6px;
+    border: 1px solid #aebfbe;
+    padding: 0 12px;
+    font: 1rem "DejaVu Sans Mono", monospace;
+    color: inherit;
+}
+button { background: var(--green); color: white; border: none; cursor: pointer; font-weight: bold; }
+button span { margin-left: 12px; }
+button:hover { background: #074f44; }
+button:disabled { background: #62777e; cursor: default; }
+:focus-visible { outline: 3px solid #368ac2; outline-offset: 2px; }
+form p { grid-column: 1 / -1; }
+#error:empty { display: none; }
+#error { padding: 12px 14px; background: #fff1eb; border-radius: 6px; }
+dl { display: grid; grid-template-columns: repeat(4, 1fr); margin: 24px 0; }
+dl div { padding: 0 24px; overflow-wrap: anywhere; }
+dl div + div { border-left: 1px solid var(--line); }
+dt { font-size: .94rem; color: var(--muted); }
+dd { font-weight: 800; font-size: clamp(1.4rem, 3vw, 2rem); font-variant-numeric: tabular-nums; }
+dd small { font-size: 1rem; font-weight: 400; color: var(--muted); }
+dl div:last-child dd { color: var(--green); }
+figure { border-top: 1px solid var(--line); padding: 20px 26px 38px; }
+figcaption span::before { content: ""; width: 25px; border-top: 2px dashed #bd591f; }
+#chart { position: relative; display: flex; list-style: none; padding: 0; height: 125px; margin-top: 34px; }
+#chart::before, #chart::after { content: ""; position: absolute; width: 100%; bottom: var(--zero); border-top: 1px solid #adc0bc; }
+#chart::after { bottom: var(--threshold); border-top: 2px dashed #bd591f; pointer-events: none; }
+li { flex: 1; position: relative; }
+li span { position: absolute; background: #b5d2cf; width: min(64%, 60px); left: 50%; transform: translateX(-50%); border-radius: 4px; }
+li .over { background: #147b6a; }
+li span::before {
+    content: attr(data-label);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: .86rem;
+    font-weight: 700;
+    background: white;
+    padding: 0 3px;
+    z-index: 1;
+}
+li span.negative::before { bottom: auto; top: 100%; }
+footer { padding-bottom: 24px; }
+@media (max-width: 800px) {
+    form { grid-template-columns: 1fr 1fr; }
+    label:first-child { grid-column: 1 / -1; }
+    dl { grid-template-columns: 1fr 1fr; gap: 20px 0; }
+    dl div:nth-child(3) { border: none; }
+    form, figure, dl div { padding-inline: 16px; }
+    dd { font-size: clamp(1rem, 4.2vw, 1.5rem); }
+}
+@media (max-width: 490px) {
+    header strong { font-size: .9rem; }
+    .eyebrow { margin-top: 22px; }
+    form { grid-template-columns: minmax(0, 1fr); }
+    figcaption, figcaption span { font-size: .8rem; }
+}

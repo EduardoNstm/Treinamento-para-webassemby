@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Measurement analyzer · Task 6</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23096859'/%3E%3Cpath d='M7 20v-6m7 6V7m7 13V11' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+</head>
+<body>
+    <header><div class="wrap">
+        <strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+            <rect width="28" height="28" rx="7" fill="#096859"/>
+            <path d="M7 20v-6m7 6V7m7 13V11" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        </svg>Programming Languages</strong>
+        <span id="status" role="status">Loading WebAssembly…</span>
+    </div></header>
+    <main class="wrap">
+        <p class="eyebrow">Task 06 &nbsp; / &nbsp; Numeric processing</p>
+        <h1>Measurement analyzer</h1>
+        <form id="measurements-form">
+            <label>Measurements
+                <input name="measurements" value="4, 10, 7, 20, 3, 15" aria-describedby="hint" autocomplete="off">
+            </label>
+            <label>Threshold
+                <input name="threshold" value="8" aria-describedby="hint" autocomplete="off">
+            </label>
+            <button disabled>Calculate <span aria-hidden="true">→</span></button>
+            <p id="hint">Separate up to 10,000 measurements with commas. Use signed 32-bit integers for both fields.</p>
+            <p id="error" role="alert"></p>
+        </form>
+        <section id="results" hidden aria-label="Results" aria-live="polite">
+            <dl>
+                <div><dt>Average</dt><dd id="average"></dd></div>
+                <div><dt>Maximum</dt><dd id="maximum"></dd></div>
+                <div><dt>Minimum</dt><dd id="minimum"></dd></div>
+                <div><dt>Above <span id="limit"></span></dt>
+                    <dd><span id="above"></span> <small>of <span id="total"></span></small></dd>
+                </div>
+            </dl>
+            <figure>
+                <figcaption><strong id="range"></strong><span>Threshold</span></figcaption>
+                <ol id="chart" aria-label="Measurements in input order"></ol>
+            </figure>
+        </section>
+        <footer>Jala University &nbsp; / &nbsp; Eduardo Nascimento do Monte</footer>
+    </main>
+</body>
+</html>

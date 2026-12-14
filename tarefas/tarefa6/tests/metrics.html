@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebAssembly checks · Task 6</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        main { max-width: 1150px; margin: 30px auto; padding: 0 16px; }
+        h1 { font-size: 2rem; margin-bottom: 10px; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        div { overflow-x: auto; margin: 14px 0; }
+        th, td { padding: 6px 12px; text-align: left; border-bottom: 1px solid #d6e1df; }
+        th { background: #172e39; color: white; }
+        td { font-size: 14px; font-variant-numeric: tabular-nums; }
+        td:last-child { font-weight: bold; color: #096859; }
+        tr.failed td { color: #a02b16; }
+    </style>
+    <script type="module" src="metrics.test.js"></script>
+</head>
+<body>
+    <main>
+        <p class="eyebrow">Task 06 / Browser verification</p>
+        <h1 id="summary" role="status">Running checks…</h1>
+        <p>Results are listed as average, maximum, minimum and count above the threshold.</p>
+        <div><table>
+            <thead><tr><th>Input or case</th><th>Threshold</th><th>Expected</th><th>Observed</th><th>Result</th></tr></thead>
+            <tbody></tbody>
+        </table></div>
+        <p>Only allocation and cleanup checks use a test double. <a href="../">Back to analyzer</a></p>
+    </main>
+</body>
+</html>
