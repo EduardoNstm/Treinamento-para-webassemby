@@ -1,6 +1,6 @@
 # Laboratórios de Linguagens de Programação e WebAssembly
 
-Este repositório reúne exercícios da disciplina de Linguagens de Programação da Jala University. O material serve para estudo e prática, com laboratórios e tarefas que incluem código-fonte, testes, relatórios e evidências de execução. Os laboratórios vão de paradigmas de programação à compilação de C para WebAssembly e ao empacotamento de aplicações JavaScript.
+Este serve para estudo e prática, com laboratórios e tarefas que incluem código-fonte, testes, relatórios e evidências de execução. Os laboratórios vão de paradigmas de programação à compilação de C para WebAssembly e ao empacotamento de aplicações JavaScript.
 
 ## Laboratórios
 
